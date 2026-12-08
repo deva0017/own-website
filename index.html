@@ -1,0 +1,684 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday My Brother ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff8f3;
+    color: #493447;
+    overflow-x: hidden;
+}
+
+section {
+    padding: 75px 20px;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #fff0e6,
+        #f9dce8,
+        #e9dcff
+    );
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.hero-small {
+    color: #a34e7b;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 70px);
+    color: #a13d70;
+}
+
+.hero h2 {
+    font-size: clamp(22px, 4vw, 32px);
+    color: #72517d;
+    margin-top: 15px;
+}
+
+.hero-description {
+    margin-top: 18px;
+    color: #765c70;
+}
+
+/* ENVELOPE */
+
+.envelope {
+    width: 230px;
+    height: 150px;
+    background: #bd6b83;
+    position: relative;
+    margin: 50px auto 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 15px 30px #85425b44;
+}
+
+.envelope:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-left: 115px solid transparent;
+    border-right: 115px solid transparent;
+    border-top: 90px solid #e9a5b5;
+    transform-origin: top;
+    transition: transform 0.8s;
+    z-index: 2;
+}
+
+.envelope.open:before {
+    transform: rotateX(180deg);
+}
+
+.envelope span {
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    color: white;
+    z-index: 3;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.btn {
+    border: none;
+    padding: 14px 30px;
+    border-radius: 35px;
+    color: white;
+    background: linear-gradient(45deg, #a13d70, #e58da6);
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 0 6px 20px #a13d7044;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.06);
+}
+
+/* LETTER */
+
+#letter {
+    display: none;
+    max-width: 780px;
+    margin: 35px auto 0;
+    background: #fffdf8;
+    border: 2px solid #e9c9a5;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px #6d476622;
+    line-height: 2;
+    animation: appear 1s ease;
+}
+
+#letter h2 {
+    color: #a13d70;
+    margin-bottom: 25px;
+}
+
+#letter p {
+    margin-bottom: 18px;
+    color: #69546a;
+}
+
+.signature {
+    color: #a13d70;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SECTION HEADINGS */
+
+.title {
+    font-size: clamp(30px, 5vw, 43px);
+    color: #994271;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #876b82;
+    margin-bottom: 40px;
+}
+
+/* MEMORIES */
+
+.memories {
+    background: linear-gradient(
+        135deg,
+        #fffaf1,
+        #fceaf1,
+        #f0eaff
+    );
+}
+
+.gallery {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.photo {
+    background: white;
+    padding: 13px 13px 22px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px #61446622;
+    transition: 0.4s;
+}
+
+.photo:nth-child(odd) {
+    transform: rotate(-1deg);
+}
+
+.photo:nth-child(even) {
+    transform: rotate(1deg);
+}
+
+.photo:hover {
+    transform: translateY(-8px) rotate(0deg);
+}
+
+.photo img {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.photo p {
+    text-align: center;
+    margin-top: 15px;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    color: #a04778;
+}
+
+/* QUOTES */
+
+.birthday-quotes {
+    background: linear-gradient(
+        135deg,
+        #fff0f5,
+        #f3e8ff,
+        #fff5df
+    );
+}
+
+.quote-container {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.quote-card {
+    padding: 38px 25px;
+    text-align: center;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px #6c426622;
+    transition: 0.4s;
+}
+
+.quote-card:hover {
+    transform: translateY(-10px);
+}
+
+.quote-one {
+    background: linear-gradient(135deg, #f9c5d1, #fce4ec);
+    color: #963b68;
+}
+
+.quote-two {
+    background: linear-gradient(135deg, #d9c7ff, #eee4ff);
+    color: #6742a0;
+}
+
+.quote-card span {
+    font-size: 40px;
+}
+
+.quote-card p {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+.quote-card h3 {
+    font-size: 15px;
+}
+
+/* FINAL SURPRISE */
+
+.final-section {
+    background: #fff8f3;
+}
+
+.final {
+    max-width: 850px;
+    margin: auto;
+    padding: 65px 25px;
+    text-align: center;
+    color: white;
+    border-radius: 30px;
+    background: linear-gradient(
+        135deg,
+        #85386c,
+        #c45a88,
+        #e99a9e
+    );
+    box-shadow: 0 15px 40px #9b547044;
+}
+
+.final h2 {
+    font-size: clamp(30px, 5vw, 43px);
+    margin-bottom: 25px;
+}
+
+.final p {
+    line-height: 2.2;
+    font-size: 16px;
+}
+
+.final .btn {
+    background: white;
+    color: #a13d70;
+    font-weight: 600;
+}
+
+#surpriseMessage {
+    display: none;
+    margin-top: 30px;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    line-height: 1.8;
+    animation: appear 1s ease;
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    z-index: 20;
+    animation: float 6s linear forwards;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #f7e6ec;
+    color: #87536e;
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media(max-width:650px) {
+    .gallery,
+    .quote-container {
+        grid-template-columns: 1fr;
+    }
+
+    .photo img {
+        height: 300px;
+    }
+
+    #letter {
+        padding: 25px;
+    }
+
+    .quote-card p {
+        font-size: 21px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <p class="hero-small">
+        ✨ A SPECIAL SURPRISE MADE WITH LOVE ✨
+    </p>
+
+    <h1>Happy Birthday!</h1>
+
+    <h2>To My Dearest Brother ❤️</h2>
+
+    <p class="hero-description">
+        A bond beyond words, a lifetime of memories.
+    </p>
+
+    <div class="envelope" id="envelope" onclick="openLetter()">
+        <span>💌 Open Your Letter</span>
+    </div>
+
+    <button class="btn" onclick="openLetter()">
+        Open Your Surprise ❤️
+    </button>
+
+    <!-- BIRTHDAY LETTER -->
+
+    <div id="letter">
+
+        <h2>Dear Brother, ❤️</h2>
+
+        <p>
+            Today is not just another day. It is a celebration
+            of someone who makes my life more beautiful.
+        </p>
+
+        <p>
+            We may have different opinions, silly fights,
+            endless teasing and unforgettable moments.
+            But behind all those little arguments is a bond
+            that I will always treasure.
+        </p>
+
+        <p>
+            Growing up together has given me memories
+            that I will carry throughout my life.
+            Every laugh, every fight and every little moment
+            has become a beautiful part of my story.
+        </p>
+
+        <p>
+            I wish you endless happiness, good health,
+            success and the courage to achieve every dream.
+            May your smile never fade.
+        </p>
+
+        <p>
+            No matter how much time passes or where life
+            takes us, you will always be my brother
+            and a special part of my heart.
+        </p>
+
+        <h2>Happy Birthday, Brother! 🎂</h2>
+
+        <div class="signature">
+            With Love, Your Sibling ❤️
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MEMORY GALLERY -->
+
+<section class="memories">
+
+    <h2 class="title">Our Beautiful Memories 📸</h2>
+
+    <p class="subtitle">
+        Four photographs, countless memories, one beautiful bond.
+    </p>
+
+    <div class="gallery">
+
+        <!-- YOUR PHOTO -->
+        <div class="photo">
+            <img src="images/me.jpg" alt="My photo">
+            <p>One Beautiful Memory ❤️</p>
+        </div>
+
+        <!-- BROTHER PHOTO 1 -->
+        <div class="photo">
+            <img src="images/brother1.jpg" alt="Brother photo 1">
+            <p>My Forever Brother 💙</p>
+        </div>
+
+        <!-- BROTHER PHOTO 2 -->
+        <div class="photo">
+            <img src="images/brother2.jpg" alt="Brother photo 2">
+            <p>Unforgettable Moments ✨</p>
+        </div>
+
+        <!-- BROTHER PHOTO 3 -->
+        <div class="photo">
+            <img src="images/brother3.jpg" alt="Brother photo 3">
+            <p>Memories For A Lifetime 💕</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BIRTHDAY QUOTES -->
+
+<section class="birthday-quotes">
+
+    <h2 class="title">Words From My Heart 💌</h2>
+
+    <p class="subtitle">
+        Some feelings are too special for ordinary words.
+    </p>
+
+    <div class="quote-container">
+
+        <div class="quote-card quote-one">
+
+            <span>💖</span>
+
+            <p>
+                "Different fights, endless memories,
+                and one unbreakable bond.
+                Happy Birthday!"
+            </p>
+
+            <h3>Forever Together ❤️</h3>
+
+        </div>
+
+        <div class="quote-card quote-two">
+
+            <span>✨</span>
+
+            <p>
+                "Growing up together is a blessing
+                I'll always cherish.
+                Happy Birthday!"
+            </p>
+
+            <h3>Memories Forever 🥰</h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL SURPRISE -->
+
+<section class="final-section">
+
+    <div class="final">
+
+        <h2>🎂 Happy Birthday, Brother! 🎂</h2>
+
+        <p>
+            May your dreams become reality.<br>
+            May happiness follow you everywhere.<br>
+            May every new year bring you success.<br><br>
+
+            Thank you for being a beautiful part
+            of my childhood and my life.
+        </p>
+
+        <button class="btn" onclick="celebrate()">
+            One More Surprise 🎉
+        </button>
+
+        <div id="surpriseMessage">
+
+            You are not just my brother,<br>
+            you are a lifetime of memories! ❤️<br><br>
+
+            No matter what happens,<br>
+            our bond will always remain unbreakable.<br><br>
+
+            Love You Always! 💖
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+    Made with Endless Love ❤️
+    <br>
+    A Birthday Gift That Will Last Forever ✨
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function openLetter() {
+
+    const envelope = document.getElementById("envelope");
+    const letter = document.getElementById("letter");
+
+    envelope.classList.add("open");
+
+    letter.style.display = "block";
+
+    setTimeout(() => {
+        letter.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+    }, 300);
+
+}
+
+function createHearts() {
+
+    const emojis = ["❤️", "💖", "💕", "✨", "💗", "🎉"];
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.innerHTML =
+        emojis[Math.floor(Math.random() * emojis.length)];
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (15 + Math.random() * 25) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+
+}
+
+setInterval(createHearts, 700);
+
+
+function celebrate() {
+
+    const message =
+        document.getElementById("surpriseMessage");
+
+    message.style.display = "block";
+
+    for (let i = 0; i < 50; i++) {
+
+        setTimeout(createHearts, i * 80);
+
+    }
+
+    message.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+}
+
+</script>
+
+</body>
+</html>
